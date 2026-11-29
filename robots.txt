@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gotosan.github.io/statistik-provinsi-indonesia/sitemap.xml
